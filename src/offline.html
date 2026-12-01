@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bağlantı Bekleniyor — OctoWeb</title>
+  <style>
+    :root {
+      --bg: #0d1117;
+      --surface: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --accent: #2f81f7;
+      --green: #238636;
+      --green-hover: #2ea043;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(47, 129, 247, 0.12), transparent 45%),
+        radial-gradient(circle at 80% 80%, rgba(35, 134, 54, 0.1), transparent 45%),
+        var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      padding: 24px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 440px;
+      padding: 40px 36px;
+      border-radius: 16px;
+      background: rgba(22, 27, 34, 0.92);
+      border: 1px solid var(--border);
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+      text-align: center;
+      backdrop-filter: blur(12px);
+    }
+
+    .icon-wrap {
+      width: 72px;
+      height: 72px;
+      margin: 0 auto 24px;
+      border-radius: 50%;
+      background: rgba(47, 129, 247, 0.12);
+      border: 1px solid rgba(47, 129, 247, 0.35);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+
+    .icon-wrap::after {
+      content: "";
+      position: absolute;
+      inset: -8px;
+      border-radius: 50%;
+      border: 2px solid rgba(47, 129, 247, 0.35);
+      animation: pulse 2.2s ease-out infinite;
+    }
+
+    @keyframes pulse {
+      0% { transform: scale(0.92); opacity: 0.9; }
+      100% { transform: scale(1.22); opacity: 0; }
+    }
+
+    svg {
+      width: 34px;
+      height: 34px;
+      color: var(--accent);
+    }
+
+    h1 {
+      font-size: 22px;
+      font-weight: 600;
+      margin: 0 0 10px;
+      letter-spacing: -0.01em;
+    }
+
+    p {
+      font-size: 14px;
+      line-height: 1.6;
+      color: var(--muted);
+      margin: 0 0 24px;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 6px 14px;
+      border-radius: 999px;
+      background: rgba(48, 54, 61, 0.55);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--text);
+      margin-bottom: 24px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #f0883e;
+      animation: blink 1.4s ease-in-out infinite;
+    }
+
+    @keyframes blink {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.25; }
+    }
+
+    .bar {
+      height: 3px;
+      width: 100%;
+      border-radius: 999px;
+      background: rgba(48, 54, 61, 0.8);
+      overflow: hidden;
+      margin-bottom: 24px;
+    }
+
+    .bar-inner {
+      height: 100%;
+      width: 40%;
+      background: linear-gradient(90deg, transparent, var(--accent), transparent);
+      animation: slide 1.8s ease-in-out infinite;
+    }
+
+    @keyframes slide {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(350%); }
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 10px 22px;
+      border-radius: 8px;
+      background: var(--green);
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 600;
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      transition: background 0.15s ease, transform 0.1s ease;
+    }
+
+    .btn:hover {
+      background: var(--green-hover);
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+  </style>
+</head>
+<body>
+  <main class="card">
+    <div class="icon-wrap" aria-hidden="true">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M5 12.55a11 11 0 0 1 14.08 0" />
+        <path d="M8.53 16.11a6 6 0 0 1 6.95 0" />
+        <line x1="12" y1="20" x2="12.01" y2="20" />
+        <line x1="2" y1="2" x2="22" y2="22" />
+      </svg>
+    </div>
+
+    <h1>İnternet Bağlantısı Kesildi</h1>
+    <p>
+      GitHub sunucularına şu an ulaşılamıyor. Bağlantınız geri geldiği anda
+      kaldığınız sayfa otomatik olarak yenilenecektir.
+    </p>
+
+    <div class="status-pill">
+      <span class="dot"></span>
+      <span id="status-text">Bağlantı kontrol ediliyor...</span>
+    </div>
+
+    <div class="bar" aria-hidden="true">
+      <div class="bar-inner"></div>
+    </div>
+
+    <a class="btn" id="retry-btn" href="https://github.com">Şimdi Yeniden Dene</a>
+  </main>
+
+  <script>
+    const statusText = document.getElementById('status-text');
+    window.addEventListener('online', () => {
+      if (statusText) {
+        statusText.textContent = 'Bağlantı algılandı, sayfa yenileniyor...';
+      }
+    });
+  </script>
+</body>
+</html>

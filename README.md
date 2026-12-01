@@ -22,6 +22,10 @@ It keeps you focused on GitHub without getting lost in dozens of browser tabs, w
 * **💻 One-Click Clone & Open in Editor:** Clone any repository directly to your machine and open it in your local code editor (e.g., VS Code).
 * **🔗 Smart Link Routing:** Internal GitHub links stay inside the app, while external links open in your default web browser.
 
+### ⬇️ Download
+
+Download the latest pre-built installers for **Windows** (`.exe`), **macOS** (`.dmg`), and **Linux** (`.AppImage` / `.deb`) from the [Releases](https://github.com/keqingexe/OctoWeb/releases) page.
+
 ### ⌨️ Keyboard Shortcuts
 
 | Windows / Linux | macOS | Action |
@@ -30,39 +34,6 @@ It keeps you focused on GitHub without getting lost in dozens of browser tabs, w
 | `Alt + Left / Right` | `Cmd + [ / ]` | Navigate Back / Forward |
 | `Ctrl + R` | `Cmd + R` | Reload page |
 | `Ctrl + +` / `Ctrl + -` | `Cmd + +` / `Cmd + -` | Zoom In / Out |
-
-### 🚀 Installation & Development
-
-1. **Clone the repository:**
-   ```bash
-   git clone [https://github.com/keqingexe/OctoWeb.git](https://github.com/keqingexe/OctoWeb)
-   cd OctoWeb
-   ```
-
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
-
-3. **Start the application:**
-   ```bash
-   npm start
-   ```
-
-### 📦 Packaging (Build)
-
-Build standalone installers for your operating system:
-
-```bash
-# Linux (.AppImage / .deb)
-npx electron-builder --linux
-
-# Windows (.exe)
-npx electron-builder --win
-
-# macOS (.dmg)
-npx electron-builder --mac
-```
 
 ### ⚠️ Disclaimer
 
@@ -85,6 +56,10 @@ Tarayıcıdaki onlarca sekme arasında kaybolmadan GitHub'a odaklanmanızı sağ
 * **💻 Tek Tıkla Klonla ve Editörde Aç:** İncelediğiniz bir repoyu doğrudan bilgisayarınıza klonlayıp yerel kod editörünüzde (VS Code vb.) açın.
 * **🔗 Akıllı Link Yönetimi:** GitHub içi bağlantılar uygulama içinde kalırken, harici bağlantılar varsayılan tarayıcınızda açılır.
 
+### ⬇️ İndirme
+
+**Windows** (`.exe`), **macOS** (`.dmg`) ve **Linux** (`.AppImage` / `.deb`) için hazır kurulum dosyalarını [Releases](https://github.com/keqingexe/OctoWeb/releases) sayfasından indirebilirsiniz.
+
 ### ⌨️ Klavye Kısayolları
 
 | Kısayol (Windows / Linux) | Kısayol (macOS) | İşlev |
@@ -93,39 +68,6 @@ Tarayıcıdaki onlarca sekme arasında kaybolmadan GitHub'a odaklanmanızı sağ
 | `Alt + Sol / Sağ Ok` | `Cmd + [ / ]` | Önceki / Sonraki sayfaya git |
 | `Ctrl + R` | `Cmd + R` | Sayfayı yenile |
 | `Ctrl + +` / `Ctrl + -` | `Cmd + +` / `Cmd + -` | Yakınlaştır / Uzaklaştır |
-
-### 🚀 Kurulum ve Geliştirme
-
-1. **Depoyu klonlayın:**
-   ```bash
-   git clone [https://github.com/keqingexe/OctoWeb.git](https://github.com/keqingexe/OctoWeb.git)
-   cd OctoWeb
-   ```
-
-2. **Bağımlılıkları yükleyin:**
-   ```bash
-   npm install
-   ```
-
-3. **Uygulamayı başlatın:**
-   ```bash
-   npm start
-   ```
-
-### 📦 Paketleme (Build)
-
-Kendi işletim sisteminiz için kurulabilir paket oluşturmak için:
-
-```bash
-# Linux (.AppImage / .deb)
-npx electron-builder --linux
-
-# Windows (.exe)
-npx electron-builder --win
-
-# macOS (.dmg)
-npx electron-builder --mac
-```
 
 ### ⚠️ Yasal Uyarı
 

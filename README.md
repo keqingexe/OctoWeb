@@ -35,7 +35,7 @@ It keeps you focused on GitHub without getting lost in dozens of browser tabs, w
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/KULLANICI_ADIN/OctoWeb.git](https://github.com/KULLANICI_ADIN/OctoWeb.git)
+   git clone [https://github.com/keqingexe/OctoWeb.git](https://github.com/keqingexe/OctoWeb)
    cd OctoWeb
    ```
 
@@ -98,7 +98,7 @@ Tarayıcıdaki onlarca sekme arasında kaybolmadan GitHub'a odaklanmanızı sağ
 
 1. **Depoyu klonlayın:**
    ```bash
-   git clone [https://github.com/KULLANICI_ADIN/OctoWeb.git](https://github.com/KULLANICI_ADIN/OctoWeb.git)
+   git clone [https://github.com/keqingexe/OctoWeb.git](https://github.com/keqingexe/OctoWeb.git)
    cd OctoWeb
    ```
 

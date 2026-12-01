@@ -5,7 +5,7 @@
   "description": "GitHub masaüstü istemcisi — çoklu hesap, sistem tepsisi, bildirim rozeti ve tek tıkla klonlama desteğiyle.",
   "main": "main.js",
   "author": "OctoWeb",
-  "license": "MIT",
+  "license": "GPL-3.0",
   "scripts": {
     "start": "electron .",
     "build": "electron-builder",

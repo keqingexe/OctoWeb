@@ -135,4 +135,4 @@ Bu proje resmi bir GitHub uygulaması değildir; GitHub web arayüzünü masaüs
 
 ## 📄 License / Lisans
 
-This project is licensed under the [MIT License](LICENSE). / Bu proje [MIT Lisansı](LICENSE) altında lisanslanmıştır.
+This project is licensed under the [GNU GPL v3.0](LICENSE). / Bu proje [GNU GPL v3.0](LICENSE) altında lisanslanmıştır.
